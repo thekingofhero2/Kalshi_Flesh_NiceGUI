@@ -1,10 +1,11 @@
-# kalshi_flesh
+<h1 align="center">KALSHI_FLESH</h1>
+
+<p align="center">
+  <b>Only the middle of the move — never the tail.</b> A locally-run Kalshi account management and trading workstation built with NiceGUI.<br>
+  English | <a href="#简体中文">简体中文</a>
+</p>
 
 <img src="fish_flesh.jpg" alt="kalshi_flesh" width="100%">
-
-**Only the middle of the move — never the tail.** A locally-run Kalshi account management and trading workstation built with NiceGUI.
-
-English | [简体中文](#简体中文)
 
 ---
 
