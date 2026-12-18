@@ -30,7 +30,7 @@ MANIFEST
 #   Usually these files are written by a python script from a template
 #   before PyInstaller builds the exe, so as to inject date/other infos into it.
 *.manifest
-*.spec
+# KalshiDesk.spec 是项目打包配置，需要纳入版本管理，不忽略 *.spec
 
 # Installer logs
 pip-log.txt
@@ -159,9 +159,6 @@ ENV/
 env.bak/
 venv.bak/
 
-# Conda environments
-conda-meta/
-
 # Spyder project settings
 .spyderproject
 .spyproject
@@ -208,6 +205,12 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# 本机运行数据（PEM 私钥、登录会话、代理配置，含敏感信息）
+/data/
+*.pem
+# NiceGUI 会话存储（含登录态）
+/.nicegui/
+
 # Ruff stuff:
 .ruff_cache/
 
@@ -221,3 +224,4 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+_work/

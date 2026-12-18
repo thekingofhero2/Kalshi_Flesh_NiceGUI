@@ -1,0 +1,8 @@
+nicegui==3.14.0
+cryptography>=42.0
+requests[socks]>=2.31
+duckdb>=1.1
+pytz
+PySocks
+websockets>=15,<17
+python-socks[asyncio]>=2.4
